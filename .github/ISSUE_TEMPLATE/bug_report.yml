@@ -50,7 +50,7 @@ body:
       description: OS, runtime version, browser, or any other relevant environment details.
       placeholder: |
         - OS: Windows 11 / macOS 14 / Ubuntu 24
-        - Runtime: .NET 9.0 / Node 20 / Python 3.12 / ...
+        - Runtime: .NET 10.0 / Node 20 / Python 3.12 / ...
         - Package version (if applicable): 1.0.0
         - Browser (if applicable): Chrome 123
     validations:
