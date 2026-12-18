@@ -10,10 +10,11 @@ GitHub applies root-level health files from this public `.github` repository to 
 
 | What | How |
 | --- | --- |
-| **Library source** (`StangaNetLib.*` and related library code) | Written **by hand**, after careful research and personal development. This is the core of the organization. |
-| **Code documentation** (XML comments, API prose), **README** files, and **[stanganet.github.io](https://stanganet.github.io)** | Written **with AI**. Useful for discovery and onboarding; not treated as the key deliverable of StangaNet. |
+| **Library source, 1.x** (`net8.0` / `net9.0`, frozen) | Written **by hand**, after careful research and personal development. |
+| **Library source, 2.0.0 and later** (`net10.0` / `net11.0`) | Developed **with several AI models** (cloud and locally-run), reviewed by the maintainer before every release. |
+| **Code documentation** (XML comments, API prose), **README** files, and **[stanganet.github.io](https://stanganet.github.io)** | Written **with AI**. Useful for discovery and onboarding. |
 
-The organization profile text lives in [`profile/README.md`](./profile/README.md).
+Full policy: [`AI.md`](./AI.md). The organization profile text lives in [`profile/README.md`](./profile/README.md).
 
 ---
 
@@ -27,6 +28,7 @@ The organization profile text lives in [`profile/README.md`](./profile/README.md
 | `SECURITY.md` | Vulnerability reporting |
 | `SUPPORT.md` | How to get help |
 | `GOVERNANCE.md` | Decision-making model |
+| `AI.md` | How AI is used in development (from 2.0.0) |
 | `DISCUSSIONS.md` | How to use Discussions vs Issues |
 | `LICENSE` / `NOTICE` | Default Apache-2.0 license materials |
 | `CODEOWNERS` | Default ownership for this repo |

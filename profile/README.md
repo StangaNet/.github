@@ -14,7 +14,7 @@ Repositories are published under the Apache License 2.0. You may use, modify, an
 
 ## How things are built
 
-**Libraries are the craft.** Every line of library source code is written by hand, after careful research and personal development — design, implementation, tests, and packaging included. That work is the point of StangaNet.
+**From personal challenge to AI testbed.** StangaNet started as a personal challenge: the 1.x line of the libraries was written entirely by hand, after careful research — design, implementation, tests, and packaging included. From **2.0.0** it is also a testbed for modern, AI-assisted development, using several models including locally-run ones. Every change is reviewed by the maintainer before release. Details: **[AI in StangaNet development](https://github.com/StangaNet/.github/blob/main/AI.md)**.
 
 **Documentation is support material.** XML/API comments in the libraries, repository README files, and the documentation site **[stanganet.github.io](https://stanganet.github.io)** are produced with AI assistance. They are useful for discovery and onboarding, but they are **not** treated as the core of the organization: the libraries are. Docs may lag releases by a few days.
 
@@ -32,7 +32,7 @@ Centralized guides and technical references for the StangaNetLib suite (and rela
 
 .NET libraries (`net10.0` / `net11.0`; the 1.x line for `net8.0` / `net9.0` is deprecated) published to [GitHub Packages](https://github.com/orgs/StangaNet/packages). Shared CI lives in [StangaNet/.github](https://github.com/StangaNet/.github).
 
-Hand-written source; AI-assisted docs and READMEs (see [How things are built](#how-things-are-built)).
+1.x source hand-written; 2.x developed with AI and reviewed before release; AI-assisted docs and READMEs (see [How things are built](#how-things-are-built)). The 2.x line is an experimental environment: SemVer is respected, but the libraries are not guaranteed for critical production use.
 
 ### Foundation
 

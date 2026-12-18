@@ -5,8 +5,10 @@
 StangaNet is a personal organization with a single maintainer.
 Technical, directional, and operational decisions are made by that maintainer.
 
-**Library code** is hand-written following research and personal development — that is the organization’s primary craft.
-**Documentation** (in-code docs, READMEs, and [stanganet.github.io](https://stanganet.github.io)) is produced with AI assistance and is not treated as the core of the organization.
+**Library code** of the 1.x line was hand-written following research and personal development.
+From **2.0.0**, library code is developed together with several AI models (cloud and locally-run); the maintainer reviews every change before a release and remains responsible for it.
+**Documentation** (in-code docs, READMEs, and [stanganet.github.io](https://stanganet.github.io)) is produced with AI assistance.
+See [AI.md](./AI.md) for the full policy.
 
 ## Roles
 
@@ -19,13 +21,7 @@ A `maintainers` team may be created for future structure; currently it contains 
 
 ## Technical controls
 
-All `StangaNetLib.*` repositories have an active ruleset on `main`:
-
-- Require a pull request before merging
-- At least 1 approving review
-- Dismiss stale reviews when new commits are pushed
-- Block force pushes
-- Block branch deletions
+No branch rulesets are active. Changes, including those written by AI models, may be committed directly to `main`; review happens before each release is published.
 
 Wiki is disabled on all repositories.
 Discussions are enabled **only** on the `.github` repository.

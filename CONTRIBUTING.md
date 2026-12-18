@@ -11,7 +11,7 @@ They are **not open for external contributions**.
 - **Wiki is disabled** on all repositories.
 - **Discussions are enabled only** on this `.github` repository. Use Issues on individual repositories for bugs and feature ideas.
 
-Technical enforcement is in place via branch rulesets on all `StangaNetLib.*` repositories: changes to `main` require a pull request with at least one approving review, stale reviews are dismissed, force pushes and branch deletions are blocked.
+This is a policy decision, not a technical one: no branch rulesets are active. See [GOVERNANCE.md](./GOVERNANCE.md) and, for how AI is used in development from 2.0.0, [AI.md](./AI.md).
 
 ## What you can do
 

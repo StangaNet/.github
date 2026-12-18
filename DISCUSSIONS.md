@@ -28,7 +28,7 @@ Use Issues on the relevant repository for:
 - Responses are best-effort; there is no SLA
 - All interaction must follow the [Code of Conduct](./CODE_OF_CONDUCT.md)
 - Wiki is disabled everywhere
-- Branch protection rulesets are active on all library repositories
+- From 2.0.0, libraries are developed with AI assistance; see [AI.md](./AI.md)
 
 | Input | Channel | Outcome |
 | --- | --- | --- |
